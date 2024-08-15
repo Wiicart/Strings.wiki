@@ -11,7 +11,7 @@ Each of these channels works in a slightly different way.
 
 ## Commonalities
 All individual channel settings are found in `channels.yml`.\
-All of these channels share the following things in common:\
+All of these channels share the following things in common:
 
 * Chat Formatting\
   Each channel's chat formatting can be configured.\
@@ -43,9 +43,12 @@ In `channels.yml` these channels are `type: stringchannel`.
 ## WorldChannel
 These channels are like StringChannels, except that if the membership is `default`, only players in a certain world will receive the messages.\
 These channels can still be manually joined with /channel join <channel> and if the channel is joined, you will receive messages no matter what world you are in.
+In `channels.yml` these channels are `type: world`.
 ## ProximityChannel
 This type of channel is also like StringChannels, except that when a player sends a message, only players in a defined distance will receive the message.
-Just as WorldChannels, if you manually join the channel, you will receive messages in this channel no matter what distance you are from the player.  
+Just as WorldChannels, if you manually join the channel, you will receive messages in this channel no matter what distance you are from the player.\  
+In `channels.yml` these channels are `type: proximity`.
+
 ## Developer
 All channels in the API are represented as "**Strings**Channel"(s), not "**String**Channel"(s).\
 Channels can be retrieved from the StringsAPI instance with `StringsAPI#getChannel(String name)`, which will return a `Optional`.\
