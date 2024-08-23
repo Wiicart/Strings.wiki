@@ -11,7 +11,7 @@ For example, a 5 minute delay is represented as:\
 `delay: 5m`
 
 For the broadcasts themselves, all broadcasts are under the `broadcasts:` section.\
-Each broadcast starts with its title and then there's a list of the messages in the broadcast.\
+Each broadcast starts with its name and then there's a list of the messages in the broadcast.\
 Basic syntax:
 ```
 broadcasts:
