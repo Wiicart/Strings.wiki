@@ -1,5 +1,25 @@
 # Broadcasts
 Strings offers an automatic broadcast feature available in `broadcasts.yml`.
+
+By default, auto broadcasts are disabled.  They can easily be enabled by setting `enabled: true`.
+
+There are two options for sequences.  These are `ordered` and `random`.  When set to random, the order will be shuffled once every broadcast has been sent.
+
+The delay between broadcasts can be set with the `delay` option. You can type in whatever number you want, followed by a unit.\
+Valid units are `s` for seconds and `m` for minutes.\
+For example, a 5 minute delay is represented as:\
+`delay: 5m`
+
+For the broadcasts themselves, all broadcasts are under the `broadcasts:` section.\
+Each broadcast starts with its title and then there's a list of the messages in the broadcast.\
+Basic syntax:
+```
+broadcasts:
+  <broadcast-name>:
+     - 'Text'
+     - 'Text
+````
+
 <details>
 <summary>Default Configuration</summary>
 
@@ -36,23 +56,4 @@ broadcasts:
 
 
 </details>
-
-By default, auto broadcasts are disabled.  They can easily be enabled by setting `enabled: true`.\
-
-There are two options for sequences.  These are `ordered` and `random`.  When set to random, the order will be shuffled once every broadcast has been sent.
-
-The delay between broadcasts can be set with the `delay` option. You can type in whatever number you want, followed by a unit.\
-Valid units are `s` for seconds and `m` for minutes.\
-For example, a 5 minute delay is represented as:\
-`delay: 5m`
-
-For the broadcasts themselves, all broadcasts are under the `broadcasts:` section.\
-Each broadcast starts with its title and then there's a list of the messages in the broadcast.\
-Basic syntax:
-```
-broadcasts:
-  <broadcast-name>:
-     - 'Text'
-     - 'Text
-````
 
