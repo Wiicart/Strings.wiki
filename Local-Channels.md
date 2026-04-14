@@ -1,4 +1,4 @@
-Local Channels are generally limited to a certain scope (worlds) defined in `channels.yml`.<br/>
+Local Channels are limited to a certain scope (worlds) defined in `channels.yml`.<br/>
 There are 6 bundled local channel types. In addition to recipients discussed in each section, channel _monitors_ (/monitor <channel>), and those with permission (`strings.channels.<channel-name>.receive`) will receive messages.
 
 **IMPORTANT:**<br/>
@@ -10,8 +10,15 @@ Example:
     - "world2"
 ```
 
+# Channel Types
+* [World Channel](#world-channel)
+* [Horizontal Proximity Channel](#horizontal-proximity-channel)
+* [3D Proximity Channel](#3d-proximity-channel)
+* [Strict Variants](#strict-channels)
+
 # Strict Channels
-Each of the channel types discussed below have _strict_ variants available, which can be chosen by adding `_strict` to the end of their channel types in `channels.yml` (Example: `type: world_strict`).
+Each of the channel types discussed below have _strict_ variants available, which can be chosen by adding `_strict` to the end of their channel types in `channels.yml` (Example: `type: world_strict`).<br/>
+**Since _strictness_ modifies behavior uniformly, only standard channels will be listed on this page.**
 <br/>
 <br/>
 The main difference betwen strict channels and their counterparts has to do with channel members.<br/>
