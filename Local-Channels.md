@@ -10,5 +10,8 @@ Example:
     - "world2"
 ```
 
-## WorldChannel
+## World Channel
 **channels.yml**: `type: world`
+
+**Description**<br/>
+This is the most basic local channel type. Intended for use through standard channel resolution, not through direct membership. Messages will only be sent to players in worlds that the channel covers, in addition to admins.
