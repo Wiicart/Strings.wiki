@@ -11,7 +11,14 @@ Example:
 ```
 
 ## World Channel
-**channels.yml**: `type: world`
+**channels.yml**: `type: world`<br/>
 
 **Description**<br/>
 This is the most basic local channel type. Intended for use through standard channel resolution, not through direct membership. Messages will only be sent to players in worlds that the channel covers, in addition to admins.
+
+## Horizontal Proximity Channel
+**channels.yml**: `type: horizontal_proximity`<br/>
+**Required configuration in channels.yml:** `distance: <Message_Proximity_Range>`
+
+**Description**<br/>
+This channel only send messages to players in a certain horizontal range from the sender. While the channel can be active in multiple worlds, the proximity calculation will only include those in the same world as the sender. Admins and monitors will receive all messages sent.
