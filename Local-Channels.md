@@ -1,5 +1,5 @@
 Local Channels are limited to a certain scope (worlds) defined in `channels.yml`.<br/>
-There are 6 bundled local channel types. In addition to recipients discussed in each section, channel _monitors_ (/monitor <channel>), and those with permission (`strings.channels.<channel-name>.receive`) will receive messages.
+There are 6 bundled local channel types. In addition to recipients discussed in each section, channel _monitors_ (/monitor <channel>), and those with permission (`strings.channels.<channel-name>.receive`) will receive messages. Please note that all local channels have [strict](strict-channels) variants.
 
 **IMPORTANT:**<br/>
 In `channels.yml`, **ALL** local channels must contain a list of worlds they apply to.<br/>
