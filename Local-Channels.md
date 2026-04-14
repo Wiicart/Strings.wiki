@@ -15,6 +15,9 @@ Example:
 * [Horizontal Proximity Channel](#horizontal-proximity-channel)
 * [3D Proximity Channel](#3d-proximity-channel)
 * [Strict Variants](#strict-channels)
+<br/>
+<br/>
+<br/>
 
 # Strict Channels
 Each of the channel types discussed below have _strict_ variants available, which can be chosen by adding `_strict` to the end of their channel types in `channels.yml` (Example: `type: world_strict`).<br/>
@@ -34,6 +37,9 @@ Players must specifically join a channel to be a member via `/channel join <chan
 * Channel members must be in scope and range to receive messages sent by other players.
 * Players can still receive all messages sent in the channel by monitoring the channel `/channel monitor <channel>`.
 * To send a message to all players in the channel, the message must be broadcast `/channel broadcast <channel> <message>`.
+<br/>
+<br/>
+<br/>
 
 ## World Channel
 **channels.yml**: `type: world`<br/>
@@ -61,7 +67,9 @@ This is the most basic local channel type. Intended for use through standard cha
     broadcast-format: "&8[&3World2&8] &f{message}"
 ```
 </details>
-
+<br/>
+<br/>
+<br/>
 
 ## Horizontal Proximity Channel
 **channels.yml**: `type: horizontal_proximity`<br/>
@@ -90,6 +98,9 @@ This channel only send messages to players in a certain horizontal range from th
     broadcast-format: "&8[&3World2&8] &f{message}"
 ```
 </details>
+<br/>
+<br/>
+<br/>
 
 ## 3D Proximity Channel
 **channels.yml**: `type: proximity`<br/>
