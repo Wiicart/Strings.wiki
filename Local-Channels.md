@@ -68,4 +68,54 @@ This is the most basic local channel type. Intended for use through standard cha
 **Required configuration in channels.yml:** `distance: <Message_Proximity_Range>`
 
 **Description**<br/>
-This channel only send messages to players in a certain horizontal range from the sender. While the channel can be active in multiple worlds, the proximity calculation will only include those in the same world as the sender. 
+This channel only send messages to players in a certain horizontal range from the sender. This differs from the 3D proximity channel, by disregarding height difference as part of distance. While the channel can be active in multiple worlds, the proximity calculation will only include those in the same world as the sender. 
+<details>
+<summary>Example entry in channels.yml</summary>
+
+```
+  proximity:
+    format: "{prefix}{displayname}{suffix} &7» &f{message}"
+    call-event: true
+    filter-profanity: false
+    block-urls: false
+    cooldown: false
+    type: horizontal_proximity
+    worlds:
+      - "world2"
+    membership: default
+    message-deletion: false
+    priority: 10
+    distance: 30
+    symbol: "^"
+    broadcast-format: "&8[&3World2&8] &f{message}"
+```
+</details>
+
+## 3D Proximity Channel
+**channels.yml**: `type: proximity`<br/>
+**Required configuration in channels.yml:** `distance: <Message_Proximity_Range>`
+
+**Description**<br/>
+This channel only send messages to players in a certain 3d range from the sender. This differs from the horizontal proximity channel, by considering height difference as part of distance. While the channel can be active in multiple worlds, the proximity calculation will only include those in the same world as the sender. 
+<details>
+<summary>Example entry in channels.yml</summary>
+
+```
+  proximity:
+    format: "{prefix}{displayname}{suffix} &7» &f{message}"
+    call-event: true
+    filter-profanity: false
+    block-urls: false
+    cooldown: false
+    type: proximity
+    worlds:
+      - "world2"
+    membership: default
+    message-deletion: false
+    priority: 10
+    distance: 30
+    symbol: "^"
+    broadcast-format: "&8[&3World2&8] &f{message}"
+```
+</details>
+
